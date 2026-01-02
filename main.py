@@ -1,10 +1,12 @@
 name:str= 'GIAIC (Governor Iniatiative For Ai And Computing)'
 print ("GIAIC stand for : ",name )
 print("Hello World From Leeza")
+print("YOLO badge ")
+# leeza sarwar
 
 
 def giaic():
-    print("hello world")
+    print("hello world🚀")
 
     
 # string
